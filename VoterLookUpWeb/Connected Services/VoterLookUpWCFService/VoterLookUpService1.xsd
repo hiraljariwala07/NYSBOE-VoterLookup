@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/VoterLookUpWCF" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/VoterLookUpWCF" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:complexType name="ArrayOfVoterSearchDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="VoterSearchDataContract" nillable="true" type="tns:VoterSearchDataContract" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfVoterSearchDataContract" nillable="true" type="tns:ArrayOfVoterSearchDataContract" />
+  <xs:complexType name="VoterSearchDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AssemblyDistrict" nillable="true" type="xs:int" />
+      <xs:element minOccurs="0" name="BOEContactUrl" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CongressionalDistrict" nillable="true" type="xs:int" />
+      <xs:element minOccurs="0" name="CountyCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CountyLegislativeDistrict" nillable="true" type="xs:int" />
+      <xs:element minOccurs="0" name="CountyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="County_Voter_Id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EarlyVotingmsg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ElectionDistrict" nillable="true" type="xs:int" />
+      <xs:element minOccurs="0" name="FullName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IDVerificationMsg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MailingAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NotificationMsg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PoliticalParty" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PollingPlaceInternalId" nillable="true" type="xs:int" />
+      <xs:element minOccurs="0" name="PollingPlaceMsg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SearchOutcomeMsg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SenateDistrict" nillable="true" type="xs:int" />
+      <xs:element minOccurs="0" name="Statusdecription" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StreetName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StreetNum" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Town" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="VoterStatus" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Ward" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="internalid" nillable="true" type="xs:int" />
+      <xs:element minOccurs="0" name="preRegvoterMsg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="voterMsg" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="VoterSearchDataContract" nillable="true" type="tns:VoterSearchDataContract" />
+  <xs:complexType name="ArrayOfCountyCodesDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="CountyCodesDataContract" nillable="true" type="tns:CountyCodesDataContract" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfCountyCodesDataContract" nillable="true" type="tns:ArrayOfCountyCodesDataContract" />
+  <xs:complexType name="CountyCodesDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CountyCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CountyName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CountyCodesDataContract" nillable="true" type="tns:CountyCodesDataContract" />
+  <xs:complexType name="ArrayOfPollinPlaceDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="PollinPlaceDataContract" nillable="true" type="tns:PollinPlaceDataContract" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPollinPlaceDataContract" nillable="true" type="tns:ArrayOfPollinPlaceDataContract" />
+  <xs:complexType name="PollinPlaceDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CountyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EarlyVotingmsg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FullPollingAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GetDirectionlink" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GoogleMaplink" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LastUpdatedDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PollingAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PollingCityStateZip" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PollingPlaceComments" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PollingPlaceMsg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PollingPlaceName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Zip" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PollinPlaceDataContract" nillable="true" type="tns:PollinPlaceDataContract" />
+  <xs:complexType name="ArrayOfSystemParameterDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="SystemParameterDataContract" nillable="true" type="tns:SystemParameterDataContract" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfSystemParameterDataContract" nillable="true" type="tns:ArrayOfSystemParameterDataContract" />
+  <xs:complexType name="SystemParameterDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Isdeleted" type="xs:boolean" />
+      <xs:element minOccurs="0" name="ParameterId" type="xs:int" />
+      <xs:element minOccurs="0" name="ParameterName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ParameterValue" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="SystemParameterDataContract" nillable="true" type="tns:SystemParameterDataContract" />
+  <xs:complexType name="ArrayOfEVPollingPlaceDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="EVPollingPlaceDataContract" nillable="true" type="tns:EVPollingPlaceDataContract" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfEVPollingPlaceDataContract" nillable="true" type="tns:ArrayOfEVPollingPlaceDataContract" />
+  <xs:complexType name="EVPollingPlaceDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="City" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Comments" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CountyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Day10Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Day1Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Day2Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Day3Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Day4Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Day5Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Day6Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Day7Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Day8Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Day9Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Directionlink" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DropdownPollingPlaceName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EarlyVotingLastDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EarlyVotingMsg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FullPollingAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GoogleMapLink" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LastUpdatedDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PollingCityStateZip" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PollingPlaceAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PollingPlaceId" type="xs:int" />
+      <xs:element minOccurs="0" name="PollingPlaceName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Zip" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="EVPollingPlaceDataContract" nillable="true" type="tns:EVPollingPlaceDataContract" />
+  <xs:complexType name="ArrayOfEVRegularPPDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="EVRegularPPDataContract" nillable="true" type="tns:EVRegularPPDataContract" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfEVRegularPPDataContract" nillable="true" type="tns:ArrayOfEVRegularPPDataContract" />
+  <xs:complexType name="EVRegularPPDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CountyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EarlyVotingmsg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FullPollingAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GetDirectionlink" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GoogleMaplink" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LastUpdatedDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PollingAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PollingCityStateZip" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PollingPlaceMsg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PollingPlaceName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Zip" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppCity" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppComments" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppCountyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppDay10Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppDay1Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppDay2Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppDay3Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppDay4Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppDay5Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppDay6Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppDay7Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppDay8Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppDay9Time" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppDirectionlink" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppEarlyVotingMsg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppFullPollingAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppGoogleMapLink" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppLastUpdatedDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppPollingCityStateZip" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppPollingPlaceAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppPollingPlaceId" type="xs:int" />
+      <xs:element minOccurs="0" name="evppPollingPlaceName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="evppZip" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="EVRegularPPDataContract" nillable="true" type="tns:EVRegularPPDataContract" />
+  <xs:complexType name="ArrayOfUserMessageDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="UserMessageDataContract" nillable="true" type="tns:UserMessageDataContract" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfUserMessageDataContract" nillable="true" type="tns:ArrayOfUserMessageDataContract" />
+  <xs:complexType name="UserMessageDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="LanguageCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserMessageCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UserMessageValue" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="UserMessageDataContract" nillable="true" type="tns:UserMessageDataContract" />
+  <xs:complexType name="ArrayOfCandidateInfoDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="CandidateInfoDataContract" nillable="true" type="tns:CandidateInfoDataContract" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfCandidateInfoDataContract" nillable="true" type="tns:ArrayOfCandidateInfoDataContract" />
+  <xs:complexType name="CandidateInfoDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BallotPropDesc" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BallotPropTypeDesc" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CandidateDisplayInfo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CandidateWidth" type="xs:int" />
+      <xs:element minOccurs="0" name="CountyManualMsg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DashWidth" type="xs:int" />
+      <xs:element minOccurs="0" name="DisplayCandidateName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DisplayCandidateParty" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ElectionHeader" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ElectionId" type="xs:int" />
+      <xs:element minOccurs="0" name="ElectionName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="InternalId" type="xs:int" />
+      <xs:element minOccurs="0" name="Office" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OfficeHeader" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PartyWidth" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CandidateInfoDataContract" nillable="true" type="tns:CandidateInfoDataContract" />
+  <xs:complexType name="ArrayOfErrorConfigDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ErrorConfigDataContract" nillable="true" type="tns:ErrorConfigDataContract" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfErrorConfigDataContract" nillable="true" type="tns:ArrayOfErrorConfigDataContract" />
+  <xs:complexType name="ErrorConfigDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ErrorConfigCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ErrorConfigValue" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ErrorConfigDataContract" nillable="true" type="tns:ErrorConfigDataContract" />
+  <xs:complexType name="BallotTrackingViewDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AppInfoSvList" nillable="true" type="tns:ArrayOfApplicationDataContract" />
+      <xs:element minOccurs="0" name="BTInfoSvList" nillable="true" type="tns:ArrayOfBTDataContract" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="BallotTrackingViewDataContract" nillable="true" type="tns:BallotTrackingViewDataContract" />
+  <xs:complexType name="ArrayOfApplicationDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ApplicationDataContract" nillable="true" type="tns:ApplicationDataContract" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfApplicationDataContract" nillable="true" type="tns:ArrayOfApplicationDataContract" />
+  <xs:complexType name="ApplicationDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ApplicationMsg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CountyCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NoBallotMsg" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ApplicationDataContract" nillable="true" type="tns:ApplicationDataContract" />
+  <xs:complexType name="ArrayOfBTDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="BTDataContract" nillable="true" type="tns:BTDataContract" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfBTDataContract" nillable="true" type="tns:ArrayOfBTDataContract" />
+  <xs:complexType name="BTDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BallotMsg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CountyCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ElectionCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ElectionDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ElectionDisplayName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ElectionName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IsCollapsible" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="BTDataContract" nillable="true" type="tns:BTDataContract" />
+  <xs:complexType name="SampleBallotDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="County_Code" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Internal_Id" type="xs:int" />
+      <xs:element minOccurs="0" name="SampleBTBanner" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SampleBTFooterMsg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SampleBTLink" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SampleBTLinkName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SampleBTMsg" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="SampleBallotDataContract" nillable="true" type="tns:SampleBallotDataContract" />
+  <xs:complexType name="ArrayOfScreenLabelResultDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ScreenLabelResultDataContract" nillable="true" type="tns:ScreenLabelResultDataContract" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfScreenLabelResultDataContract" nillable="true" type="tns:ArrayOfScreenLabelResultDataContract" />
+  <xs:complexType name="ScreenLabelResultDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="FieldName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LabelText" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LanguageCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ScreenName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ScreenLabelResultDataContract" nillable="true" type="tns:ScreenLabelResultDataContract" />
+  <xs:complexType name="ArrayOfLanguageDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="LanguageDataContract" nillable="true" type="tns:LanguageDataContract" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfLanguageDataContract" nillable="true" type="tns:ArrayOfLanguageDataContract" />
+  <xs:complexType name="LanguageDataContract">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CombinedLanguageName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LanguageCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LanguageName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LanguageNameNative" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="LanguageDataContract" nillable="true" type="tns:LanguageDataContract" />
+</xs:schema>

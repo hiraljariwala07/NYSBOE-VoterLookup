@@ -1,0 +1,81 @@
+﻿.desktop-show {
+    display: none;
+}
+
+.rightbtn {
+    float: left;
+}
+
+.divfont {
+    font-family: 'Courier New';
+}
+
+.notbold {
+    font-weight: normal
+}
+
+.InfoBoxBody {
+    padding-top: 0em;
+}
+
+@media (max-width: 980px) {
+    .rightdiv {
+        margin-top: 20px;
+    }
+
+    .desktop-show {
+        display: inline;
+    }
+}
+
+.BTaccordion:after {
+    content: '\002B';
+    color: #777;
+    font-weight: bold;
+    float: right;
+}
+
+.BTactive:after {
+    content: "\2212";
+    margin-left: -10px;
+}
+
+
+.accordion:after {
+    content: '\002B';
+    color: #777;
+    font-weight: bold;
+    float: right;
+    /*margin-left: -10px;*/  /*5px; Changed 02/18/2021*/
+    
+}
+
+.active:after {
+    content: "\2212";
+    margin-left: -10px;
+}
+
+.panel {
+    margin-bottom: 0px;
+}
+
+
+
+/*/*/ /*/*/
+/* Set width on the form input elements since they're 100% wide by default */
+input,
+select,
+textarea {
+    max-width: 380px;
+}
+
+/*form Border*/
+
+
+@media screen and (max-width : 850px) {
+    .searchBackground {
+        padding: 11px;
+    }
+ 
+}
+

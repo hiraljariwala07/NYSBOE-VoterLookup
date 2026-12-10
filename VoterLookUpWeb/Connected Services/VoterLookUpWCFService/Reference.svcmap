@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="387e2894-9967-44a8-a0dc-98bac3e581cb" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:57236/VoterLookUpService.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="VoterLookUpService2.xsd" MetadataType="Schema" ID="d55a269b-ee7f-4227-b732-edf8971fbd5f" SourceId="1" SourceUrl="http://localhost:57236/VoterLookUpService.svc?xsd=xsd0" />
+    <MetadataFile FileName="VoterLookUpService3.xsd" MetadataType="Schema" ID="b7f91165-eb43-436d-b731-a0eeeec4dcbd" SourceId="1" SourceUrl="http://localhost:57236/VoterLookUpService.svc?xsd=xsd3" />
+    <MetadataFile FileName="VoterLookUpService.disco" MetadataType="Disco" ID="e91b01cf-9fd3-46e1-92cc-db6743272d78" SourceId="1" SourceUrl="http://localhost:57236/VoterLookUpService.svc?disco" />
+    <MetadataFile FileName="VoterLookUpService.wsdl" MetadataType="Wsdl" ID="104198b3-7428-4c4a-9b17-e284c88f0290" SourceId="1" SourceUrl="http://localhost:57236/VoterLookUpService.svc?wsdl" />
+    <MetadataFile FileName="VoterLookUpService.xsd" MetadataType="Schema" ID="36acd3db-aa62-4d88-9dd2-d3b8f943c10d" SourceId="1" SourceUrl="http://localhost:57236/VoterLookUpService.svc?xsd=xsd1" />
+    <MetadataFile FileName="VoterLookUpService1.xsd" MetadataType="Schema" ID="aacc3239-53de-4d57-b2f2-3370638abba0" SourceId="1" SourceUrl="http://localhost:57236/VoterLookUpService.svc?xsd=xsd2" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

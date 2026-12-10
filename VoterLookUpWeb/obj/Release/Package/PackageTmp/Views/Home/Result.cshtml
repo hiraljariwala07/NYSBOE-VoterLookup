@@ -1,0 +1,555 @@
+﻿@model VoterLookUp.Models.SearchVoterResultViewModel
+@{
+    /**/
+    ViewBag.Title = "Voter Details Screen for VoterLookUp ";
+}
+@*<script src="~/Scripts/jquery-ui.js"></script>*@
+
+<link href="~/Content/Result.css" rel="stylesheet" />
+<div class="searchBackground">
+    <div class="form-horizontal headertopmargin">
+        <h1 class="screentxt-header-NYSBOE-h4 ">
+            @*Voter Registration and Poll Site Search Results*@
+            Poll Site, Registration, and Mail Ballot Information
+        </h1>
+        <hr />
+        <!-- updated logic for Notification Msg 11/13/2023 -->
+        @if (!string.IsNullOrEmpty(Model.VoterInfoList.FirstOrDefault().NotificationMsg))
+        {
+            <div class="atag-NYSBOE alert alert-warning myfont1 form-Div input" style="background-color:#fcf8e3;color:black" id="warning">
+                @Html.Raw(Model.VoterInfoList.FirstOrDefault().NotificationMsg)
+            </div>
+        }
+
+        <!-- Polling Place Information-->
+        <div class="InfoBox">
+            <h2 class="InfoBoxHeader screentxt-header-NYSBOE-header" style="margin-top:0px;padding-left:15px;"><strong>Polling Place Information</strong></h2>
+
+            <!-- preReg Msg  07/19/2023 -->
+            @if (Model.VoterInfoList.FirstOrDefault().preRegvoterMsg != "")
+            {
+                <div class="atag-NYSBOE" style="padding-left:5px;padding-right:5px;">
+                    @Html.Raw(Model.VoterInfoList.FirstOrDefault().preRegvoterMsg)
+                </div>
+
+            }
+
+            <!-- Voter Msg 06/03/2024 -->
+            @if (Model.VoterInfoList.FirstOrDefault().voterMsg != "")
+            {
+                <div class="atag-NYSBOE col-md-12">
+                    @Html.Raw(Model.VoterInfoList.FirstOrDefault().voterMsg)
+                </div>
+
+            }
+            <!-- Early voting Polling Place Information-->
+            @if (Model.EVdateValid == null) // Check EVDate is Null or EVdate is Grater then today date
+            {
+                <h2 class="InfoBoxHeader screentxt-header-NYSBOE-header" style="margin-top:0px;padding-left:15px;background-color:#ebf5fc;">
+                    <strong>Early Voting Poll Site</strong>
+                </h2>
+
+            }
+            else if (Model.EVdateValid != null && Model.Earlyvotinglastdate > DateTime.Now)
+            {
+                <button aria-expanded="true" class="accordion active InfoBoxHeader screentxt-header-NYSBOE-header" style="margin-top:0px;padding-left:15px;background-color:#ebf5fc;margin-bottom: 1px;width:100%;text-align:left;font-weight:bold;border:none;">
+                    Early Voting Poll Site
+                </button>
+
+
+            }
+            else if (Model.EVdateValid != null && Model.Earlyvotinglastdate < DateTime.Now)
+            {
+
+                <button aria-expanded="false" class="accordion InfoBoxHeader screentxt-header-NYSBOE-header" style="margin-top:0px;padding-left:15px;background-color:#ebf5fc;margin-bottom: 1px;width:100%;text-align:left;font-weight:bold;border:none;">
+
+                    Early Voting Poll Site
+                </button>
+            }
+
+
+            <div id="panel" class="panel">
+                <div class="InfoBoxBody">
+                    <div class="atag-NYSBOE col-md-12">
+                        @*@Html.Raw(Model.VoterInfoList.FirstOrDefault().EarlyVotingmsg)*@
+                        @Html.Raw(Model.EarlyVotingPollingPlaceInfo.First().EarlyVotingMsg)
+                        <br class="desktop-show" />
+                        <br class="desktop-show" />
+
+                    </div>
+
+                    @if (Model.EarlyVotingPollingPlaceInfo.Count() > 1) // Multiple Records
+                    {
+                        <br />
+                        <div class="atag-NYSBOE col-md-12">
+                            @Html.DropDownListFor(M => M.EarlyVotingPollingPlaceInfo, new SelectList(Model.EarlyVotingPollingPlaceInfo, "PollingPlaceId", "DropdownPollingPlaceName"), "Select early voting polling place", new { id = "evpplist", @class = "form-control form-select input", aria_label = "Please select early voting polling place" })
+                        </div>
+
+                        <br />
+                        <div id="evppdiv" class="InfoBoxBody">
+                            <div class="col-md-6">
+                                <div id="divEVPPName" style="font-weight:bold;"></div>
+                                <div id="divEVPPAddress" style="font-weight:bold;"></div>
+                                <div id="divEVPPDir" class="atag-NYSBOE" style="font-weight:bold;"></div>
+                                <div id="divComments"></div>
+                                <br />
+
+                                <div id="divDay1Time" class="divfont"></div>
+                                <div id="divDay2Time" class="divfont"></div>
+                                <div id="divDay3Time" class="divfont"></div>
+                                <div id="divDay4Time" class="divfont"></div>
+                                <div id="divDay5Time" class="divfont"></div>
+                                <div id="divDay6Time" class="divfont"></div>
+                                <div id="divDay7Time" class="divfont"></div>
+                                <div id="divDay8Time" class="divfont"></div>
+                                <div id="divDay9Time" class="divfont"></div>
+                                <div id="divDay10Time" class="divfont"></div>
+                                <br />
+                            </div>
+                            <div class="atag-NYSBOE col-md-5 rightdiv">
+                                <div id="divEVPPGoogleMap" style="font-weight:bold;"></div>
+                            </div>
+                        </div>
+                    }
+                    else if (Model.EarlyVotingPollingPlaceInfo.Count() == 1 && Model.EarlyVotingPollingPlaceInfo.First().PollingPlaceId != 0) // one record
+                    {
+                        <br />
+                        <div class="InfoBoxBody">
+                            <div class="col-md-6">
+                                <div><strong> @Html.DisplayFor(m => m.EarlyVotingPollingPlaceInfo.FirstOrDefault().PollingPlaceName)</strong> </div>
+                                <div><strong> @Html.DisplayFor(m => m.EarlyVotingPollingPlaceInfo.FirstOrDefault().PollingPlaceAddress)</strong></div>
+                                <div class="atag-NYSBOE"><strong> @Html.DisplayFor(m => m.EarlyVotingPollingPlaceInfo.FirstOrDefault().PollingCityStateZip)</strong>&nbsp; @Html.Raw(Model.EarlyVotingPollingPlaceInfo.FirstOrDefault().Directionlink)</div>
+                                <div> @Html.DisplayFor(m => m.EarlyVotingPollingPlaceInfo.FirstOrDefault().Comments)</div>
+                                <br />
+
+                                <div class="divfont"> @Html.Raw(Model.EarlyVotingPollingPlaceInfo.FirstOrDefault().Day1Time)</div>
+                                <div class="divfont"> @Html.Raw(Model.EarlyVotingPollingPlaceInfo.FirstOrDefault().Day2Time)</div>
+                                <div class="divfont"> @Html.Raw(Model.EarlyVotingPollingPlaceInfo.FirstOrDefault().Day3Time)</div>
+                                <div class="divfont"> @Html.Raw(Model.EarlyVotingPollingPlaceInfo.FirstOrDefault().Day4Time)</div>
+                                <div class="divfont"> @Html.Raw(Model.EarlyVotingPollingPlaceInfo.FirstOrDefault().Day5Time)</div>
+                                <div class="divfont"> @Html.Raw(Model.EarlyVotingPollingPlaceInfo.FirstOrDefault().Day6Time)</div>
+                                <div class="divfont"> @Html.Raw(Model.EarlyVotingPollingPlaceInfo.FirstOrDefault().Day7Time)</div>
+                                <div class="divfont"> @Html.Raw(Model.EarlyVotingPollingPlaceInfo.FirstOrDefault().Day8Time)</div>
+                                <div class="divfont"> @Html.Raw(Model.EarlyVotingPollingPlaceInfo.FirstOrDefault().Day9Time)</div>
+                                <div class="divfont"> @Html.Raw(Model.EarlyVotingPollingPlaceInfo.FirstOrDefault().Day10Time)</div>
+                                <br />
+                            </div>
+                            <div class="atag-NYSBOE col-md-5 rightdiv">
+                                @if (Model.GoogleMapFlag == "true") // Value is coming from web.config
+                                {
+                                    @Html.Raw(Model.EarlyVotingPollingPlaceInfo.FirstOrDefault().GoogleMapLink)
+                                }
+                            </div>
+                        </div>
+                    }
+
+                </div>
+            </div>
+
+            <!-- Election Day Poll Site-->
+
+            <h2 class="InfoBoxHeader screentxt-header-NYSBOE-header" style="margin-top:0px;padding-left:15px;background-color:#ebf5fc;"><strong>Election Day Poll Site</strong></h2>
+
+            @if (Model.PollingPlaceInfo.PollingPlaceName == "" && Model.PollingPlaceInfo.PollingPlaceMsg != "")
+            {
+
+                <div class="InfoBoxBody">
+                    <div class="atag-NYSBOE col-md-12">
+                        @Html.Raw(Model.PollingPlaceInfo.PollingPlaceMsg)
+                    </div>
+                </div>
+
+            }
+            else
+            {
+
+                if (Model.PollingPlaceInfo != null)
+                {
+                    <div class="InfoBoxBody">
+                        <div class="col-md-12">
+                            @Html.DisplayFor(m => m.PollingPlaceInfo.PollingPlaceMsg)
+                            <br class="desktop-show" />
+                            <br class="desktop-show" />
+                        </div>
+                    </div>
+
+                    <div class="InfoBoxBody">
+                        @*<br />*@
+                        <div class="col-md-6">
+
+                            <div><strong> @Html.DisplayFor(m => m.PollingPlaceInfo.PollingPlaceName)</strong></div>
+                            <div><strong>@Html.DisplayFor(m => m.PollingPlaceInfo.PollingAddress)</strong></div>
+                            <div class="atag-NYSBOE"><strong>@Html.DisplayFor(m => m.PollingPlaceInfo.PollingCityStateZip)</strong>&nbsp; @Html.Raw(Model.PollingPlaceInfo.GetDirectionlink)&nbsp; @Html.Raw(Model.PollingPlaceInfo.PollingPlaceComments) </div>
+
+                        </div>
+
+                        <div class="atag-NYSBOE col-md-5 rightdiv">
+                            @if (Model.GoogleMapFlag == "true") // Value is coming from web.config
+                            {
+                                @Html.Raw(Model.PollingPlaceInfo.GoogleMaplink)
+                            }
+                        </div>
+                    </div>
+                }
+
+            }
+        </div>
+        <p></p>
+
+        <!-- Voter Information-->
+        <div class="InfoBox">
+            <h2 class="InfoBoxHeader screentxt-header-NYSBOE-header" style="margin-top:0px;padding-left:15px;"><strong>Voter Information</strong></h2>
+
+            <div class="InfoBoxBody">
+                <div class="col-md-6">
+
+                    <div><strong>Name : </strong>&nbsp;@Html.DisplayFor(m => m.VoterInfoList.FirstOrDefault().FullName)</div>
+                    <div><strong>Address : </strong>&nbsp;@Html.DisplayFor(m => m.VoterInfoList.FirstOrDefault().Address)</div>
+                </div>
+                <div class="atag-NYSBOE col-md-5">
+                    <div><strong>Mailing Address (if any) : </strong>&nbsp; @Html.DisplayFor(m => m.VoterInfoList.FirstOrDefault().MailingAddress)</div>
+                    <div><strong>Political Party : </strong>&nbsp;@Html.DisplayFor(m => m.VoterInfoList.FirstOrDefault().PoliticalParty)</div>
+                    <div><strong>Voter Status : </strong>&nbsp;@Html.DisplayFor(m => m.VoterInfoList.FirstOrDefault().Statusdecription)</div>
+
+                </div>
+            </div>
+            @if (Model.VoterInfoList.FirstOrDefault().IDVerificationMsg != "") // IDMsgVerification
+            {
+                <div class="atag-NYSBOE col-md-12">
+                    @Html.Raw(Model.VoterInfoList.FirstOrDefault().IDVerificationMsg)
+                </div>
+            }
+        </div>
+
+
+        @*<p>&nbsp;</p>*@
+        <!-- preReg Msg  07/19/2023 -->
+        @if (Model.VoterInfoList.FirstOrDefault().preRegvoterMsg != "")
+        {
+            <p>
+                <div class="atag-NYSBOE" style="padding-left:5px;padding-right:5px;">
+                    @Html.Raw(Model.VoterInfoList.FirstOrDefault().preRegvoterMsg)
+                </div>
+            </p>
+
+        }
+        else
+        {
+            <p></p>
+
+        }
+        <!-- Voter District Information-->
+        <div class="InfoBox">
+            <h2 class="InfoBoxHeader screentxt-header-NYSBOE-header" style="margin-top:0px;padding-left:15px;"><strong>Voter District Information</strong></h2>
+
+            <div class="InfoBoxBody">
+                <div class="col-md-6">
+
+                    <div><strong>Election District : </strong>&nbsp;@Html.DisplayFor(m => m.VoterInfoList.FirstOrDefault().ElectionDistrict)</div>
+                    <div><strong>County Legislative District : </strong>&nbsp;@Html.DisplayFor(m => m.VoterInfoList.FirstOrDefault().CountyLegislativeDistrict)</div>
+                    <div><strong>Senate District : </strong>&nbsp;@Html.DisplayFor(m => m.VoterInfoList.FirstOrDefault().SenateDistrict)</div>
+                    <div><strong>Assembly District : </strong>&nbsp;@Html.DisplayFor(m => m.VoterInfoList.FirstOrDefault().AssemblyDistrict)</div>
+                </div>
+                <div class="atag-NYSBOE col-md-5">
+                    <div><strong>Congressional District : </strong>&nbsp; @Html.DisplayFor(m => m.VoterInfoList.FirstOrDefault().CongressionalDistrict)</div>
+                    <div><strong>Town : </strong>&nbsp;@Html.DisplayFor(m => m.VoterInfoList.FirstOrDefault().Town)</div>
+                    <div><strong>Ward : </strong>&nbsp;@Html.DisplayFor(m => m.VoterInfoList.FirstOrDefault().Ward)</div>
+
+                </div>
+            </div>
+
+
+        </div>
+        <p></p>
+        <!-- Election Candidate Information-->
+        @*@if (Model.CandidateInfoFlag == "")
+        {
+            if (Model.CandidateInfo.Count() > 0)
+            {
+                foreach (var item in Model.CandidateInfo)
+                {
+                    <div class="InfoBox">
+                        <button aria-expanded="true" class="accordion active InfoBoxHeader  screentxt-header-NYSBOE-header" style="margin-top:0px;padding-left:15px;width:100%;text-align:left;font-weight:bold;border:none;">
+                            @item.ElectionList.First().Election_Header
+                        </button>
+
+                        <div class="InfoBoxBody">
+                            @foreach (var officeitem in item.OfficeCandidateInfoList)
+                            {
+                                <button aria-expanded="true" class="accordion active InfoBoxHeader screentxt-header-NYSBOE-header" style="margin-top:0px;padding-left:15px;background-color:#ebf5fc;margin-bottom: 1px;width:100%;text-align:left;font-weight:bold;border:none;">
+                                    @officeitem.Office_Header
+                                </button>
+
+                                <div class="InfoBoxBody">
+                                    <table class="table" style="margin-left: 0px;border-collapse: inherit;width:350px;">
+
+                                        <tr>
+                                            <th scope="col" style="border:none;padding:0px;"> <span style="height: 1px; width: 1px; position: absolute; overflow: hidden; top: -10px;"> Candidate Name</span></th>
+                                            <th scope="col" style="border:none;padding:0px;"><span style="height: 1px; width: 1px; position: absolute; overflow: hidden; top: -10px;">  Column Spacing </span></th>
+                                            <th scope="col" style="border:none;padding:0px;"><span style="height: 1px; width: 1px; position: absolute; overflow: hidden; top: -10px;">  Party </span></th>
+                                        </tr>
+
+                                        @foreach (var candidateitem in item.CandidateInfoList.Where(x => x.Office_Header == officeitem.Office_Header))
+                                        {
+
+                                            if (candidateitem.Ballot_Prop_Desc != "")
+                                            {
+                                                <br style="display: block;content:'';margin-top: 5px;" />
+                                                <div class="InfoBoxBody">
+                                                    <div class="atag-NYSBOE col-md-12" style="padding-left:8px;font-size:14px;">
+                                                        @Html.Raw(@candidateitem.Ballot_Prop_Type_Desc)
+                                                    </div>
+                                                    <br style="display: block;content:'';margin-top: 10px;" />
+                                                    <div class="atag-NYSBOE col-md-12" style="padding-left:45px;">
+                                                        @Html.Raw(@candidateitem.Ballot_Prop_Desc)
+                                                    </div>
+
+                                                </div>
+                                            }
+                                            else
+                                            {
+                                                <tbody>
+
+                                                    <tr>
+                                                        <td style="border:0;width:@candidateitem.Candidate_Width%;padding:4px;padding-left:13px;">@candidateitem.Display_Candidate_Name </td>
+                                                        <td style="border:0;width:@candidateitem.Dash_Width%; padding: 4px;padding-left:13px;"> - </td>
+                                                        <td style="border:0;width:@candidateitem.Party_Width%;padding:4px;padding-left:13px;">@candidateitem.Display_Candidate_Party</td>
+                                                    </tr>
+                                                </tbody>
+
+                                            }
+
+                                        }
+                                    </table>
+                                </div>
+
+                            }
+                        </div>
+                    </div>
+                    <br />
+                }
+
+            }
+
+        }
+        else
+        {
+            <div class="InfoBox">
+                <h2 class="InfoBoxHeader  screentxt-header-NYSBOE-header" style="margin-top:0px;padding-left:15px;"><strong> Candidate Information </strong></h2>
+                <div class="atag-NYSBOE col-md-12">
+                    @Html.Raw(Model.CandidateInfoFlag)
+
+                    <br class="desktop-show" />
+                    <br class="desktop-show" />
+                </div>
+            </div>
+            <br />
+
+        }*@
+
+        <!-- Sample Ballot Information-->
+        @if (Model.SampleBallotInfo.SampleBTBanner != "")
+        {
+            <div class="InfoBox">
+                <h2 class="InfoBoxHeader screentxt-header-NYSBOE-header" style="margin-top:0px;padding-left:15px;"><strong>@Model.SampleBallotInfo.SampleBTBanner</strong></h2>
+
+                <div class="InfoBoxBody atag-NYSBOE">
+                    @Html.Raw(Model.SampleBallotInfo.SampleBTMsg) <a class="alinkclass" href=@Model.SampleBallotInfo.SampleBTLink target="_blank"> @Model.SampleBallotInfo.SampleBTLinkName</a>
+                    @if (Model.SampleBallotInfo.SampleBTFooterMsg != "")
+                    {
+                        <div class="InfoBoxBody">
+                            <div class="atag-NYSBOE col-md-12">
+                                @Html.Raw(Model.SampleBallotInfo.SampleBTFooterMsg)
+                            </div>
+                        </div>
+                    }
+
+
+                    <br class="desktop-show" />
+                </div>
+                <br />
+            </div>
+            <p></p>
+        }
+
+        <!--Ballot Tracking Information-->
+        @*-----------*@
+        @*@if (Model.BallotTrackingInfo != null)*@
+        @if (Model.BallotTrackingInfo.Application_Msg != null || Model.BallotTrackingInfo.No_Ballot_Msg != null || Model.BallotTrackingInfo.BTInfoList.Count() != 0)
+        {
+            <div class="InfoBox">
+                <h2 class="InfoBoxHeader screentxt-header-NYSBOE-header" style="margin-top:0px;padding-left:15px;"><strong>Ballot Tracking Information</strong></h2>
+
+                @*checked the application Msg is there *@
+                @if (Model.BallotTrackingInfo.Application_Msg != null)
+                {
+                    <div class="InfoBoxBody">
+                        <div class="atag-NYSBOE col-md-12">
+                            @Html.Raw(Model.BallotTrackingInfo.Application_Msg)
+                        </div>
+                    </div>
+                }
+
+                @*checked the BT Info is there *@
+                @if (Model.BallotTrackingInfo.No_Ballot_Msg == null)
+                {
+                    foreach (var item in Model.BallotTrackingInfo.BTInfoList)
+                    {
+                        if (item.Ballot_Msg != null)
+                        {
+                            <h2 class="InfoBoxHeader screentxt-header-NYSBOE-header" style="margin-top:0px;padding-left:15px;background-color:#ebf5fc;">
+                                <strong>  @Html.Raw(item.Election_Display_Name)</strong>
+                            </h2>
+
+                            <div class="InfoBoxBody">
+                                <div class="atag-NYSBOE col-md-12">
+                                    @Html.Raw(item.Ballot_Msg)
+                                </div>
+                            </div>
+
+
+                            <br style="display: block;content:'';margin-top: 5px;" /> @*for space*@
+                        }
+                    }
+                }
+                else
+                {
+                    @*<h2 class="InfoBoxHeader screentxt-header-NYSBOE-header" style="margin-top:0px;padding-left:15px;background-color:#ebf5fc;"aria-hidden="true">
+
+                    </h2>*@
+
+                    <div class="InfoBoxBody">
+                        <div class="atag-NYSBOE col-md-12">
+                            @Html.Raw(Model.BallotTrackingInfo.No_Ballot_Msg)
+                        </div>
+                    </div>
+
+                }
+
+            </div>
+        }
+
+    </div>
+
+        <br /> @*Extra Space*@
+        <input type="reset" value="New Search" aria-label="New Search" onclick="location.href='@Url.Action("Search", "Home")'" class="btn btn-action-NYSBOE rightbtn" />
+
+        <br />
+    </div>
+
+
+<script type="text/javascript">
+    var acc = document.getElementsByClassName("accordion");
+    
+    var i;
+    for (i = 0; i < acc.length; i++) {
+        acc[i].addEventListener("click", function () {
+            //debugger;
+            this.classList.toggle("active");
+            var buttonvalue = this.classList.value;
+            var panel = this.nextElementSibling;
+            if (panel.style.display == "block") {
+                panel.style.display = "none";
+                if (buttonvalue.includes('active')) {
+                    $(this).attr('aria-expanded', 'true');
+                    
+                }
+                else {
+                    $(this).attr('aria-expanded', 'false');
+                    
+                }
+
+            }
+            else if (panel.style.display == "") {
+                panel.style.display = "none";
+                if (buttonvalue.includes('active')) {
+                    $(this).attr('aria-expanded', 'true');
+                   
+                }
+                else {
+                    $(this).attr('aria-expanded', 'false');
+                    
+                }
+            }
+            else {
+                panel.style.display = "block";
+                if (buttonvalue.includes('active')) {
+                    $(this).attr('aria-expanded', 'true');
+                    
+                }
+                else {
+                    $(this).attr('aria-expanded', 'false');
+                    
+                }
+
+            }
+        });
+    }
+
+    
+
+    $(document).ready(function () {
+        //debugger;
+        //Acoordian for Early Voting condition
+        var lst_date = '@Html.Raw(Json.Encode(Model.EVLstDate))';
+        var dta = Date();
+
+        if (lst_date != '""' ) {
+            if (dta > lst_date) {
+                $('#panel').toggle();
+            }
+            else if (dta < lst_date) {
+                $('#panel').show();
+            }
+        }
+        //
+        // NO Accordian  (05/10/2021)
+        var lst_date_Valid = '@Html.Raw(Json.Encode(Model.EVdateValid))';
+        if (lst_date_Valid == 'null') {
+            $('#panel').show();
+        }
+        // END  (05/10/2021)
+
+        $("#evppdiv").hide();
+        //
+        $("#evpplist").change(function () {
+            var evvp_id = document.getElementById("evpplist").value;
+            var jsonobj = (@Html.Raw(Json.Encode(Model.EarlyVotingPollingPlaceInfo)));
+            if (evvp_id == "") {
+                $("#evppdiv").hide();
+
+            }
+            else {
+
+                    for (var i = 0; i < jsonobj.length; i++) {
+                        var objvalue = jsonobj[i];
+
+                            if (objvalue.PollingPlaceId == evvp_id) {
+                                $("#evppdiv").show();
+                                debugger;
+                                $("#divEVPPName").text(objvalue.PollingPlaceName);
+                                $("#divEVPPAddress").text(objvalue.PollingPlaceAddress);
+                                document.getElementById("divEVPPDir").innerHTML = objvalue.PollingCityStateZip + ' ' + '<span class=' + 'notbold' +'>' +  objvalue.Directionlink +'</span>';
+                                document.getElementById("divEVPPGoogleMap").innerHTML = objvalue.GoogleMapLink;
+                                $("#divComments").text(objvalue.Comments);
+                                $("#divDay1Time").html(objvalue.Day1Time);
+                                $("#divDay2Time").html(objvalue.Day2Time);
+                                //$("#divDay3Time").text(objvalue.Day3Time);
+                                $("#divDay3Time").html(objvalue.Day3Time);
+                                $("#divDay4Time").html(objvalue.Day4Time);
+                                $("#divDay5Time").html(objvalue.Day5Time);
+                                $("#divDay6Time").html(objvalue.Day6Time);
+                                $("#divDay7Time").html(objvalue.Day7Time);
+                                $("#divDay8Time").html(objvalue.Day8Time);
+                                $("#divDay9Time").html(objvalue.Day9Time);
+                                $("#divDay10Time").html(objvalue.Day10Time);
+
+                            }
+
+                    }
+            }
+        });
+    });
+</script>
+
+

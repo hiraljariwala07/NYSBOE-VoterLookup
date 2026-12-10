@@ -1,0 +1,52 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.26430.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VoterLookUpWCF", "VoterLookUpWCF\VoterLookUpWCF.csproj", "{C3C07A69-EE56-4B96-887C-8CD411FB9D64}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VoterLookUpDAL", "VoterLookUpDAL\VoterLookUpDAL.csproj", "{6903B8A1-C0D3-48ED-9F83-B44DB1B17B60}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VoterLookUpWeb", "VoterLookUpWeb\VoterLookUpWeb.csproj", "{FF023EFF-F715-4D01-A2D1-D7150BCF3F0E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C3C07A69-EE56-4B96-887C-8CD411FB9D64}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3C07A69-EE56-4B96-887C-8CD411FB9D64}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3C07A69-EE56-4B96-887C-8CD411FB9D64}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3C07A69-EE56-4B96-887C-8CD411FB9D64}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6903B8A1-C0D3-48ED-9F83-B44DB1B17B60}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6903B8A1-C0D3-48ED-9F83-B44DB1B17B60}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6903B8A1-C0D3-48ED-9F83-B44DB1B17B60}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6903B8A1-C0D3-48ED-9F83-B44DB1B17B60}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FF023EFF-F715-4D01-A2D1-D7150BCF3F0E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF023EFF-F715-4D01-A2D1-D7150BCF3F0E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF023EFF-F715-4D01-A2D1-D7150BCF3F0E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF023EFF-F715-4D01-A2D1-D7150BCF3F0E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {062F7E36-7C9F-4C2E-9B16-F68B2ECCC8B3}
+	EndGlobalSection
+	GlobalSection(TeamFoundationVersionControl) = preSolution
+		SccNumberOfProjects = 4
+		SccEnterpriseProvider = {4CA58AB2-18FA-4F8D-95D4-32DDF27D184C}
+		SccTeamFoundationServer = http://pvstfs1s1:8080/tfs/nysboe_collection
+		SccLocalPath0 = .
+		SccProjectUniqueName1 = VoterLookUpDAL\\VoterLookUpDAL.csproj
+		SccProjectName1 = VoterLookUpDAL
+		SccLocalPath1 = VoterLookUpDAL
+		SccProjectUniqueName2 = VoterLookUpWCF\\VoterLookUpWCF.csproj
+		SccProjectName2 = VoterLookUpWCF
+		SccLocalPath2 = VoterLookUpWCF
+		SccProjectUniqueName3 = VoterLookUpWeb\\VoterLookUpWeb.csproj
+		SccProjectName3 = VoterLookUpWeb
+		SccLocalPath3 = VoterLookUpWeb
+	EndGlobalSection
+EndGlobal

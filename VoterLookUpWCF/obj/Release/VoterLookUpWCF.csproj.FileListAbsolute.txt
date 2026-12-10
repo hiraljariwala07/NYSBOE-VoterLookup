@@ -1,0 +1,156 @@
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\csc.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\csc.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\csc.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\csi.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\csi.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\System.AppContext.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\vbc.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\vbc.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\vbc.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\VBCSCompiler.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\VoterLookUpWCF.dll.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\VoterLookUpWCF.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\VoterLookUpWCF.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\VoterLookUpDAL.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\VoterLookUpDAL.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\VoterLookUpDAL.dll.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\obj\Release\VoterLookUpWCF.csprojAssemblyReference.cache
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\obj\Release\VoterLookUpWCF.csproj.CoreCompileInputs.cache
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\obj\Release\VoterLookUpWCF.csproj.CopyComplete
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\obj\Release\VoterLookUpWCF.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\VoterLookUp\VoterLookUpWCF\obj\Release\VoterLookUpWCF.pdb
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\csc.exe
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\csc.exe.config
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\csc.rsp
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\csi.exe
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\csi.rsp
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\System.AppContext.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\System.Collections.Immutable.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\System.IO.FileSystem.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\System.Reflection.Metadata.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\vbc.exe
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\vbc.exe.config
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\vbc.rsp
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\VBCSCompiler.exe
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\VBCSCompiler.exe.config
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\VoterLookUpWCF.dll.config
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\VoterLookUpWCF.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\VoterLookUpWCF.pdb
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\VoterLookUpDAL.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\VoterLookUpDAL.pdb
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\VoterLookUpDAL.dll.config
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\obj\Release\VoterLookUpWCF.csproj.CoreCompileInputs.cache
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\obj\Release\VoterLookUpWCF.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\obj\Release\VoterLookUpWCF.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\csc.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\csc.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\csc.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\csi.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\csi.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\System.AppContext.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\vbc.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\vbc.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\vbc.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\VBCSCompiler.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\VoterLookUpWCF.dll.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\VoterLookUpWCF.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\VoterLookUpWCF.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\VoterLookUpDAL.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\VoterLookUpDAL.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\VoterLookUpDAL.dll.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\obj\Release\VoterLookUpWCF.csprojAssemblyReference.cache
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\obj\Release\VoterLookUpWCF.csproj.CoreCompileInputs.cache
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\obj\Release\VoterLookUpWCF.csproj.CopyComplete
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\obj\Release\VoterLookUpWCF.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWCF\obj\Release\VoterLookUpWCF.pdb
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\obj\Release\VoterLookUpWCF.csproj.AssemblyReference.cache
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWCF\obj\Release\VoterLoo.55775EA2.Up2Date
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\csc.exe
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\csc.exe.config
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\csc.rsp
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\csi.exe
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\csi.rsp
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\System.AppContext.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\vbc.exe
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\vbc.exe.config
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\vbc.rsp
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\VBCSCompiler.exe
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\VoterLookUpWCF.dll.config
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\VoterLookUpWCF.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\VoterLookUpWCF.pdb
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\VoterLookUpDAL.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\VoterLookUpDAL.pdb
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\VoterLookUpDAL.dll.config
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\obj\Release\VoterLookUpWCF.csproj.AssemblyReference.cache
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\obj\Release\VoterLookUpWCF.csproj.CoreCompileInputs.cache
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\obj\Release\VoterLoo.55775EA2.Up2Date
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\obj\Release\VoterLookUpWCF.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWCF\obj\Release\VoterLookUpWCF.pdb

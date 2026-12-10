@@ -1,0 +1,680 @@
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\csc.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\csc.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\csc.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\csi.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\csi.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.AppContext.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\vbc.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\vbc.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\vbc.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\VBCSCompiler.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\VoterLookUp.dll.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\VoterLookUp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\VoterLookUp.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Antlr3.Runtime.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\BouncyCastle.Crypto.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.Core.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\EPPlus.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\itextsharp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\itextsharp.xmlworker.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.Web.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Newtonsoft.Json.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Helpers.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Mvc.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Optimization.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Razor.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.Deployment.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.Razor.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\WebGrease.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\BouncyCastle.Crypto.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.Core.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.Core.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\EPPlus.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\itextsharp.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Helpers.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Mvc.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Optimization.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Razor.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.Deployment.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.Razor.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Antlr3.Runtime.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Newtonsoft.Json.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.Web.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csproj.CoreCompileInputs.cache
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csproj.CopyComplete
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\obj\Debug\VoterLookUp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp\VoterLookUpWeb\obj\Debug\VoterLookUp.pdb
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\csc.exe
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\csc.exe.config
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\csc.rsp
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\csi.exe
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\csi.rsp
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\System.AppContext.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\System.Collections.Immutable.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\System.IO.FileSystem.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\System.Reflection.Metadata.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\vbc.exe
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\vbc.exe.config
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\vbc.rsp
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\VBCSCompiler.exe
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\VBCSCompiler.exe.config
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\VoterLookUp.dll.config
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\VoterLookUp.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\VoterLookUp.pdb
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Antlr3.Runtime.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\BouncyCastle.Crypto.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Common.Logging.Core.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Common.Logging.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\EPPlus.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\itextsharp.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\itextsharp.xmlworker.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.Agent.Intercept.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.DependencyCollector.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.Web.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.WindowsServer.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.Web.Infrastructure.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Newtonsoft.Json.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.Helpers.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.Mvc.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.Optimization.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.Razor.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.WebPages.Deployment.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.WebPages.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.WebPages.Razor.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\WebGrease.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\BouncyCastle.Crypto.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Common.Logging.pdb
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Common.Logging.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Common.Logging.Core.pdb
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Common.Logging.Core.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\EPPlus.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\itextsharp.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.Helpers.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.Mvc.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.Optimization.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.Razor.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.WebPages.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.WebPages.Deployment.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.WebPages.Razor.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Antlr3.Runtime.pdb
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Newtonsoft.Json.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.DependencyCollector.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.WindowsServer.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.Web.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csprojAssemblyReference.cache
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csproj.CoreCompileInputs.cache
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csproj.CopyComplete
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\obj\Debug\VoterLookUp.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp - Copy\VoterLookUpWeb\obj\Debug\VoterLookUp.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\csc.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\csc.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\csc.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\csi.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\csi.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\System.AppContext.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\vbc.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\vbc.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\vbc.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\VBCSCompiler.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\VoterLookUp.dll.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\VoterLookUp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\VoterLookUp.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Antlr3.Runtime.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\BouncyCastle.Crypto.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Common.Logging.Core.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Common.Logging.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\EPPlus.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\itextsharp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\itextsharp.xmlworker.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.Web.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Newtonsoft.Json.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.Helpers.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.Mvc.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.Optimization.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.Razor.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.WebPages.Deployment.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.WebPages.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.WebPages.Razor.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\WebGrease.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\BouncyCastle.Crypto.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Common.Logging.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Common.Logging.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Common.Logging.Core.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Common.Logging.Core.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\EPPlus.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\itextsharp.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.Helpers.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.Mvc.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.Optimization.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.Razor.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.WebPages.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.WebPages.Deployment.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\System.Web.WebPages.Razor.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Antlr3.Runtime.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Newtonsoft.Json.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\bin\Microsoft.AI.Web.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csprojAssemblyReference.cache
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csproj.CoreCompileInputs.cache
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csproj.CopyComplete
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\obj\Debug\VoterLookUp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp - Copy\VoterLookUpWeb\obj\Debug\VoterLookUp.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\csc.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\csc.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\csc.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\csi.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\csi.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\System.AppContext.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\vbc.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\vbc.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\vbc.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\VBCSCompiler.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\VoterLookUp.dll.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\VoterLookUp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\VoterLookUp.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Antlr3.Runtime.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\BouncyCastle.Crypto.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Common.Logging.Core.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Common.Logging.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\EPPlus.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\itextsharp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\itextsharp.xmlworker.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.Web.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Newtonsoft.Json.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.Helpers.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.Mvc.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.Optimization.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.Razor.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.WebPages.Deployment.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.WebPages.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.WebPages.Razor.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\WebGrease.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\BouncyCastle.Crypto.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Common.Logging.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Common.Logging.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Common.Logging.Core.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Common.Logging.Core.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\EPPlus.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\itextsharp.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.Helpers.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.Mvc.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.Optimization.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.Razor.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.WebPages.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.WebPages.Deployment.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.WebPages.Razor.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Antlr3.Runtime.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Newtonsoft.Json.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.Web.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csproj.CoreCompileInputs.cache
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csproj.CopyComplete
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\obj\Debug\VoterLookUp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\obj\Debug\VoterLookUp.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\csc.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\csc.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\csc.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\csi.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\csi.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\System.AppContext.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\vbc.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\vbc.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\vbc.rsp
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\VBCSCompiler.exe
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\VoterLookUp.dll.config
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\VoterLookUp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\VoterLookUp.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Antlr3.Runtime.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\BouncyCastle.Crypto.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Common.Logging.Core.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Common.Logging.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\EPPlus.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\itextsharp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\itextsharp.xmlworker.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.Web.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Newtonsoft.Json.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.Helpers.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.Mvc.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.Optimization.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.Razor.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.WebPages.Deployment.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.WebPages.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.WebPages.Razor.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\WebGrease.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\BouncyCastle.Crypto.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Common.Logging.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Common.Logging.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Common.Logging.Core.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Common.Logging.Core.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\EPPlus.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\itextsharp.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.Helpers.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.Mvc.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.Optimization.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.Razor.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.WebPages.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.WebPages.Deployment.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\System.Web.WebPages.Razor.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Antlr3.Runtime.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Newtonsoft.Json.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\bin\Microsoft.AI.Web.xml
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csprojAssemblyReference.cache
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csproj.CoreCompileInputs.cache
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csproj.CopyComplete
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\obj\Debug\VoterLookUp.dll
+C:\Users\elehJariwala\Documents\Visual Studio 2017\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\obj\Debug\VoterLookUp.pdb
+C:\Users\elehJariwala\Documents\Visual Studio 2017\Projects\NYSVoterLookUp_EarlyVotingPollingPlace\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csprojAssemblyReference.cache
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\csc.exe
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\csc.exe.config
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\csc.rsp
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\csi.exe
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\csi.rsp
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.AppContext.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.Collections.Immutable.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.IO.FileSystem.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.Reflection.Metadata.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\vbc.exe
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\vbc.exe.config
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\vbc.rsp
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\VBCSCompiler.exe
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\VBCSCompiler.exe.config
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\VoterLookUp.dll.config
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\VoterLookUp.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\VoterLookUp.pdb
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Antlr3.Runtime.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\BouncyCastle.Crypto.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.Core.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.Agent.Intercept.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.DependencyCollector.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.Web.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.WindowsServer.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AspNet.TelemetryCorrelation.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.Web.Infrastructure.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Newtonsoft.Json.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Recaptcha.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Buffers.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Diagnostics.DiagnosticSource.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Memory.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Numerics.Vectors.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Helpers.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Mvc.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Optimization.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Razor.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.Deployment.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.Razor.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\WebGrease.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Antlr3.Runtime.pdb
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\BouncyCastle.Crypto.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.pdb
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.Core.pdb
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.Core.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.DependencyCollector.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.PerfCounterCollector.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.Web.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.WindowsServer.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.pdb
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AspNet.TelemetryCorrelation.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Newtonsoft.Json.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\Recaptcha.pdb
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Buffers.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Diagnostics.DiagnosticSource.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Memory.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Numerics.Vectors.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Helpers.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Mvc.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Optimization.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Razor.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.Deployment.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.Razor.xml
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csproj.AssemblyReference.cache
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csproj.CoreCompileInputs.cache
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\obj\Debug\VoterLoo.E27AF43B.Up2Date
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\obj\Debug\VoterLookUp.dll
+C:\NYSVOTER\NYSVoter_Project\Branches\Main\dev\src\sln\NYSVoterLookUp\VoterLookUpWeb\obj\Debug\VoterLookUp.pdb
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\csc.exe
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\csc.exe.config
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\csc.rsp
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\csi.exe
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\csi.rsp
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.AppContext.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\vbc.exe
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\vbc.exe.config
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\vbc.rsp
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\VBCSCompiler.exe
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\VoterLookUp.dll.config
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\VoterLookUp.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\VoterLookUp.pdb
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Antlr3.Runtime.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\BouncyCastle.Crypto.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.Core.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.Web.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AspNet.TelemetryCorrelation.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Newtonsoft.Json.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Recaptcha.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Buffers.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Diagnostics.DiagnosticSource.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Memory.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Numerics.Vectors.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Helpers.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Mvc.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Optimization.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Razor.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.Deployment.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.Razor.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\WebGrease.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Antlr3.Runtime.pdb
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\BouncyCastle.Crypto.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.pdb
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.Core.pdb
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Common.Logging.Core.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.PerfCounterCollector.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.Web.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.pdb
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.AspNet.TelemetryCorrelation.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Newtonsoft.Json.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\Recaptcha.pdb
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Buffers.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Diagnostics.DiagnosticSource.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Memory.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Numerics.Vectors.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Helpers.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Mvc.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Optimization.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.Razor.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.Deployment.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\bin\System.Web.WebPages.Razor.xml
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csproj.AssemblyReference.cache
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csproj.CoreCompileInputs.cache
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\obj\Debug\VoterLoo.E27AF43B.Up2Date
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\obj\Debug\VoterLookUp.dll
+C:\Users\elehjariwala\source\repos\NYSVoterLookUp\VoterLookUpWeb\obj\Debug\VoterLookUp.pdb
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\csc.exe
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\csc.exe.config
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\csc.rsp
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\csi.exe
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\csi.rsp
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\System.AppContext.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\vbc.exe
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\vbc.exe.config
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\vbc.rsp
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\VBCSCompiler.exe
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\VoterLookUp.dll.config
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\VoterLookUp.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\VoterLookUp.pdb
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Antlr3.Runtime.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\BouncyCastle.Crypto.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Common.Logging.Core.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Common.Logging.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.AI.Web.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.AspNet.TelemetryCorrelation.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Newtonsoft.Json.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Recaptcha.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Buffers.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Diagnostics.DiagnosticSource.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Memory.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Numerics.Vectors.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Web.Helpers.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Web.Mvc.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Web.Optimization.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Web.Razor.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Web.WebPages.Deployment.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Web.WebPages.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Web.WebPages.Razor.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\WebGrease.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Antlr3.Runtime.pdb
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\BouncyCastle.Crypto.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Common.Logging.pdb
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Common.Logging.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Common.Logging.Core.pdb
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Common.Logging.Core.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.AI.PerfCounterCollector.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.AI.Web.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.pdb
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.ApplicationInsights.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.AspNet.TelemetryCorrelation.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Newtonsoft.Json.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\Recaptcha.pdb
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Buffers.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Diagnostics.DiagnosticSource.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Memory.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Numerics.Vectors.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Web.Helpers.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Web.Mvc.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Web.Optimization.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Web.Razor.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Web.WebPages.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Web.WebPages.Deployment.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\bin\System.Web.WebPages.Razor.xml
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csproj.AssemblyReference.cache
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\obj\Debug\VoterLookUpWeb.csproj.CoreCompileInputs.cache
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\obj\Debug\VoterLoo.E27AF43B.Up2Date
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\obj\Debug\VoterLookUp.dll
+C:\Users\elehjariwala\source\repos\NYSBOE-VoterLookup-WebApi\VoterLookUpWeb\obj\Debug\VoterLookUp.pdb

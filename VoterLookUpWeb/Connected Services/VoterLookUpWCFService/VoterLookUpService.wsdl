@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tns="http://tempuri.org/" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" name="VoterLookUpService" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost:57236/VoterLookUpService.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost:57236/VoterLookUpService.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost:57236/VoterLookUpService.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/VoterLookUpWCF" />
+      <xsd:import schemaLocation="http://localhost:57236/VoterLookUpService.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/System" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IVoterLookUpService_getVoterDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:getVoterDetails" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getVoterDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getVoterDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getCountyCodes_InputMessage">
+    <wsdl:part name="parameters" element="tns:getCountyCodes" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getCountyCodes_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getCountyCodesResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getPollingPlace_InputMessage">
+    <wsdl:part name="parameters" element="tns:getPollingPlace" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getPollingPlace_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getPollingPlaceResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_exceptionMapping_InputMessage">
+    <wsdl:part name="parameters" element="tns:exceptionMapping" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_exceptionMapping_OutputMessage">
+    <wsdl:part name="parameters" element="tns:exceptionMappingResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_createErrorLog_InputMessage">
+    <wsdl:part name="parameters" element="tns:createErrorLog" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_createErrorLog_OutputMessage">
+    <wsdl:part name="parameters" element="tns:createErrorLogResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getSystemParameterList_InputMessage">
+    <wsdl:part name="parameters" element="tns:getSystemParameterList" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getSystemParameterList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getSystemParameterListResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getEarlyVotingPollingPlace_InputMessage">
+    <wsdl:part name="parameters" element="tns:getEarlyVotingPollingPlace" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getEarlyVotingPollingPlace_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getEarlyVotingPollingPlaceResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getPollingPlaceDetail_InputMessage">
+    <wsdl:part name="parameters" element="tns:getPollingPlaceDetail" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getPollingPlaceDetail_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getPollingPlaceDetailResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getUserMessageList_InputMessage">
+    <wsdl:part name="parameters" element="tns:getUserMessageList" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getUserMessageList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getUserMessageListResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getSafeBoxList_InputMessage">
+    <wsdl:part name="parameters" element="tns:getSafeBoxList" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getSafeBoxList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getSafeBoxListResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getCandidateInfoList_InputMessage">
+    <wsdl:part name="parameters" element="tns:getCandidateInfoList" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getCandidateInfoList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getCandidateInfoListResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getErrorConfigList_InputMessage">
+    <wsdl:part name="parameters" element="tns:getErrorConfigList" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getErrorConfigList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getErrorConfigListResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getBTByVoter_InputMessage">
+    <wsdl:part name="parameters" element="tns:getBTByVoter" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getBTByVoter_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getBTByVoterResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getSampleBallotByVoter_InputMessage">
+    <wsdl:part name="parameters" element="tns:getSampleBallotByVoter" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getSampleBallotByVoter_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getSampleBallotByVoterResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getEnhancedVotingToken_InputMessage">
+    <wsdl:part name="parameters" element="tns:getEnhancedVotingToken" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_getEnhancedVotingToken_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getEnhancedVotingTokenResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_createEVToken_InputMessage">
+    <wsdl:part name="parameters" element="tns:createEVToken" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_createEVToken_OutputMessage">
+    <wsdl:part name="parameters" element="tns:createEVTokenResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_GetScreenLabelTextList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetScreenLabelTextList" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_GetScreenLabelTextList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetScreenLabelTextListResponse" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_GetLanguageList_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetLanguageList" />
+  </wsdl:message>
+  <wsdl:message name="IVoterLookUpService_GetLanguageList_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetLanguageListResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IVoterLookUpService">
+    <wsdl:operation name="getVoterDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/getVoterDetails" message="tns:IVoterLookUpService_getVoterDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/getVoterDetailsResponse" message="tns:IVoterLookUpService_getVoterDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="getCountyCodes">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/getCountyCodes" message="tns:IVoterLookUpService_getCountyCodes_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/getCountyCodesResponse" message="tns:IVoterLookUpService_getCountyCodes_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="getPollingPlace">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/getPollingPlace" message="tns:IVoterLookUpService_getPollingPlace_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/getPollingPlaceResponse" message="tns:IVoterLookUpService_getPollingPlace_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="exceptionMapping">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/exceptionMapping" message="tns:IVoterLookUpService_exceptionMapping_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/exceptionMappingResponse" message="tns:IVoterLookUpService_exceptionMapping_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="createErrorLog">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/createErrorLog" message="tns:IVoterLookUpService_createErrorLog_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/createErrorLogResponse" message="tns:IVoterLookUpService_createErrorLog_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="getSystemParameterList">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/getSystemParameterList" message="tns:IVoterLookUpService_getSystemParameterList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/getSystemParameterListResponse" message="tns:IVoterLookUpService_getSystemParameterList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="getEarlyVotingPollingPlace">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/getEarlyVotingPollingPlace" message="tns:IVoterLookUpService_getEarlyVotingPollingPlace_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/getEarlyVotingPollingPlaceResponse" message="tns:IVoterLookUpService_getEarlyVotingPollingPlace_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="getPollingPlaceDetail">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/getPollingPlaceDetail" message="tns:IVoterLookUpService_getPollingPlaceDetail_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/getPollingPlaceDetailResponse" message="tns:IVoterLookUpService_getPollingPlaceDetail_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="getUserMessageList">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/getUserMessageList" message="tns:IVoterLookUpService_getUserMessageList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/getUserMessageListResponse" message="tns:IVoterLookUpService_getUserMessageList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="getSafeBoxList">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/getSafeBoxList" message="tns:IVoterLookUpService_getSafeBoxList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/getSafeBoxListResponse" message="tns:IVoterLookUpService_getSafeBoxList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="getCandidateInfoList">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/getCandidateInfoList" message="tns:IVoterLookUpService_getCandidateInfoList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/getCandidateInfoListResponse" message="tns:IVoterLookUpService_getCandidateInfoList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="getErrorConfigList">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/getErrorConfigList" message="tns:IVoterLookUpService_getErrorConfigList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/getErrorConfigListResponse" message="tns:IVoterLookUpService_getErrorConfigList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="getBTByVoter">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/getBTByVoter" message="tns:IVoterLookUpService_getBTByVoter_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/getBTByVoterResponse" message="tns:IVoterLookUpService_getBTByVoter_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="getSampleBallotByVoter">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/getSampleBallotByVoter" message="tns:IVoterLookUpService_getSampleBallotByVoter_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/getSampleBallotByVoterResponse" message="tns:IVoterLookUpService_getSampleBallotByVoter_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="getEnhancedVotingToken">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/getEnhancedVotingToken" message="tns:IVoterLookUpService_getEnhancedVotingToken_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/getEnhancedVotingTokenResponse" message="tns:IVoterLookUpService_getEnhancedVotingToken_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="createEVToken">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/createEVToken" message="tns:IVoterLookUpService_createEVToken_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/createEVTokenResponse" message="tns:IVoterLookUpService_createEVToken_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetScreenLabelTextList">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/GetScreenLabelTextList" message="tns:IVoterLookUpService_GetScreenLabelTextList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/GetScreenLabelTextListResponse" message="tns:IVoterLookUpService_GetScreenLabelTextList_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLanguageList">
+      <wsdl:input wsaw:Action="http://tempuri.org/IVoterLookUpService/GetLanguageList" message="tns:IVoterLookUpService_GetLanguageList_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IVoterLookUpService/GetLanguageListResponse" message="tns:IVoterLookUpService_GetLanguageList_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IVoterLookUpService" type="tns:IVoterLookUpService">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="getVoterDetails">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/getVoterDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getCountyCodes">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/getCountyCodes" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getPollingPlace">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/getPollingPlace" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="exceptionMapping">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/exceptionMapping" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="createErrorLog">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/createErrorLog" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getSystemParameterList">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/getSystemParameterList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getEarlyVotingPollingPlace">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/getEarlyVotingPollingPlace" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getPollingPlaceDetail">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/getPollingPlaceDetail" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getUserMessageList">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/getUserMessageList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getSafeBoxList">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/getSafeBoxList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getCandidateInfoList">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/getCandidateInfoList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getErrorConfigList">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/getErrorConfigList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getBTByVoter">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/getBTByVoter" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getSampleBallotByVoter">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/getSampleBallotByVoter" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="getEnhancedVotingToken">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/getEnhancedVotingToken" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="createEVToken">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/createEVToken" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetScreenLabelTextList">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/GetScreenLabelTextList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLanguageList">
+      <soap:operation soapAction="http://tempuri.org/IVoterLookUpService/GetLanguageList" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="VoterLookUpService">
+    <wsdl:port name="BasicHttpBinding_IVoterLookUpService" binding="tns:BasicHttpBinding_IVoterLookUpService">
+      <soap:address location="http://localhost:57236/VoterLookUpService.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

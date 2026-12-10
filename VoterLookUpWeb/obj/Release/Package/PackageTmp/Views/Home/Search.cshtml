@@ -1,0 +1,258 @@
+﻿@model VoterLookUp.Models.VoterLookupModel
+@{
+
+    ViewBag.Title = "Voter Search Screen for VoterLookUp ";
+}
+
+
+@if (Model.googlerecaptchaflag == "True")
+{
+    <script src="https://www.google.com/recaptcha/api.js?render=@Model.sitekey"></script>
+}
+<style>
+    .form-group {
+        margin-bottom: 5px; /*Changed from 15px to 5 px*/
+    }
+</style>
+
+
+@using (Html.BeginForm("Search", "Home", FormMethod.Post, new { @class = "form-horizontal", id = "form", data_pg_verify = "data-pg-verify" }))
+{
+    if (Model.googlerecaptchaflag == "True")
+    {
+        @Html.Partial("_LayoutGoogleRecaptcha")
+    }
+    @Html.AntiForgeryToken()
+    @Html.ValidationSummary(true)
+
+    <div class="searchBackground">
+        <div class="form-horizontal headertopmargin">
+            <h1 class="screentxt-header-NYSBOE-h4">
+                @*Voter Registration and Poll Site Search*@
+                Poll Site Search, Voter Registration, and Mail Ballot Tracker
+            </h1>
+            <br />
+            <p> To use this page, you must be a registered voter in the New York State. </p>
+            <p> Please enter your Last Name, First Name, Date of Birth (MM/DD/YYYY format), County and Address information and press the "Search" button.</p>
+            <p> Mandatory Fields are indicated by  <span style="color:#920808"> * </span>.</p>
+
+            @*Added 10/13/2023*@
+            @if (!string.IsNullOrEmpty(Model.GlobalMsg))
+            {
+                <div class="atag-NYSBOE alert alert-warning myfont1 form-Div input" style="background-color:#fcf8e3;color:#920808">
+                    @Html.Raw(Model.GlobalMsg)
+                </div>
+            }
+
+            @*//*@
+            <hr />
+            @if (!string.IsNullOrEmpty(Model.SearchOutcomeMsg))
+            {
+                <div class="atag-NYSBOE alert alert-warning myfont1 form-Div input" style="background-color:#fcf8e3" id="warning">
+                    @Html.Raw(Model.SearchOutcomeMsg)
+                </div>
+            }
+
+            <div id="Cookieerror" class="atag-NYSBOE alert alert-warning myfont1 form-Div input" style="background-color:#fcf8e3;visibility:hidden;">
+                @Html.Raw("You need a Cookie-enabled browser to use this site.")
+            </div>
+
+            <noscript>
+                <div class="atag-NYSBOE alert alert-warning myfont1 form-Div input" style="background-color:#fcf8e3">
+                    @Html.Raw("You need a JavaScript-enabled browser to use this site.")
+                </div>
+            </noscript>
+
+
+            <div class="form-group">
+                <Label id="lblcounty" for="county" tile="Please enter County" class="control-label col-sm-2">County </Label>
+                <div class="col-md-10">
+                    @*@Html.DropDownListFor(model => model.SelectedCountyId, Model.CountyList, "Select County", new { @class = "form-control input", autocomplete = "off", id = "county", aria_required = "true", aria_label = "Please select the County from the List", aria_describedby = "county_error" })*@
+                    @Html.DropDownListFor(model => model.SelectedCountyId, Model.CountyList, "Select County", new { @class = "form-control form-select input", autocomplete = "off", id = "county", aria_required = "true", aria_label = "Please select the County from the List", aria_describedby = "county_error" })
+                    @Html.ValidationMessageFor(model => model.SelectedCountyId, "", new { @class = "text-danger", id = "county_error", role = "alert" })
+                    @for (int i = 0; i < Model.CountyList.Count(); i++) // Passing hidden values for CountyList
+                    {
+                        @Html.HiddenFor(x => x.CountyList[i].Text)
+                        @Html.HiddenFor(x => x.CountyList[i].Value)
+                    }
+                </div>
+            </div>
+            <div class="form-group">
+
+                <Label id="lbllname" for="lname" tile="Please enter Last Name" class="control-label col-sm-2">Last Name </Label>
+                <div class="col-md-10">
+                    @Html.TextBoxFor(Model => Model.Lastname, new { @class = "form-control input", autocomplete = "off", id = "lname", aria_required = "true", @maxlength = "50", aria_label = "Please Enter the Last Name", aria_describedby = "lname_error", onkeypress = "return /[a-zA-Z-' ]/i.test(event.key)", oncopy = "return false", onpaste = "return false" })
+                    @Html.ValidationMessageFor(Model => Model.Lastname, "", new { @class = "text-danger", id = "lname_error", role = "alert" })
+                </div>
+            </div>
+            <div class="form-group">
+                <Label id="lblfname" for="fname" tile="Please enter First Name" class="control-label col-sm-2">First Name </Label>
+                <div class="col-md-10">
+                    @Html.TextBoxFor(Model => Model.Firstname, new { @class = "form-control input", autocomplete = "off", id = "fname", aria_required = "true", @maxlength = "50", aria_label = "Please Enter the First Name", aria_describedby = "fname_error", onkeypress = "return /[a-zA-Z-' ]/i.test(event.key)", oncopy = "return false", onpaste = "return false" })
+                    @Html.ValidationMessageFor(Model => Model.Firstname, "", new { @class = "text-danger", id = "fname_error", role = "alert" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                <Label id="lbldob" for="dob" tile="Please enter Date of Birth" class="control-label col-sm-2">Date of Birth </Label>
+                <div class="col-md-10">
+
+                    @Html.TextBoxFor(model => model.DateOfBirth, new { @class = "form-control change input", autocomplete = "off", id = "dob", @placeholder = "MM/DD/YYYY", @maxlength = "10", aria_label = "Please Enter the Date of Birth MM/DD/YYYY", aria_describedby = "dateofbirth_error", oncopy = "return false", onpaste = "return false" })
+                    @Html.ValidationMessageFor(model => model.DateOfBirth, "", new { @class = "text-danger", id = "dateofbirth_error", role = "alert" })
+
+                    @Html.HiddenFor(model => model.DateOfBirth)
+                </div>
+            </div>
+
+            <div class="form-group">
+
+                <Label id="lblzip" for="zip" tile="Please enter Zipcode" class="control-label col-sm-2">Zip Code </Label>
+                <div class="col-md-10">
+                    @Html.TextBoxFor(Model => Model.Zipcode, new { @class = "form-control input", autocomplete = "off", id = "zip", aria_required = "true", aria_label = "Please Enter the Zip", @maxlength = "5", aria_describedby = "zip_error", @onKeyPress = "return isNumber(event,this.value.length);", oncopy = "return false", onpaste = "return false" })
+                    @Html.ValidationMessageFor(Model => Model.Zipcode, "", new { @class = "text-danger", id = "zip_error", role = "alert" })
+
+                </div>
+            </div>
+            @if (Model.lblCapchaExpired != null)
+            {
+
+                <div class="form-group">
+                    <p></p>
+                    <div class="col-sm-offset-2 col-sm-10">
+                        <span style="color:#920808">
+                            @Model.lblCapchaExpired
+                        </span>
+                    </div>
+                </div>
+            }
+
+            <div id="inline-badge"></div>
+            <div id="btnCookieerror" class="form-group">
+                <p></p>
+                <div class="col-sm-offset-2 col-sm-10">
+                    <input id="submitbtn" type="submit" value="Search" class="btn btn-action-NYSBOE" />
+                    &nbsp; &nbsp;
+                    <input type="reset" value="Clear" onclick="location.href='@Url.Action("Search", "Home")'" class="btn btn-action-NYSBOE" />
+                </div>
+            </div>
+            <br />
+
+            @Html.HiddenFor(model => model.StreetNum, new { id = "hiddenStreetNum" })
+            @Html.HiddenFor(model => model.StreetName, new { id = "hiddenStreetName" })
+            @Html.HiddenFor(model => model.internalid, new { id = "hiddeninternalid" })
+
+            @if (Model.VoterInfoList != null && Model.VoterInfoList.Count() > 1)
+            {
+                <div class="InfoBox">
+                    <h2 class="InfoBoxHeader screentxt-header-NYSBOE-header" style="margin-top:0px;padding-left:15px;"><strong>Multiple matches are found</strong></h2>
+                    <table class="table-responsive">
+                        <thead>
+                            <tr>
+                                <th scope="col"> Name</th>
+                                <th scope="col"> Address</th>
+                                <th scope="col"> Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var item in Model.VoterInfoList)
+                            {
+                                <tr>
+                                    <td>@item.FullName</td>
+                                    <td>@item.Address</td>
+                                    <td>
+
+                                        <input data-id="@item.StreetName" data-id2="@item.StreetNum" data-id3="@item.internalid" type="submit" value="Select" style="color:#1c478c" class="buttonlink" />
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+
+            }
+        </div>
+    </div>
+
+    if (Model.googlerecaptchaflag == "True")
+    {
+        //Google reCaptcha
+        <input id="g-recaptcha-response" type="text" name="g-recaptcha-response" style="display:none" required />
+        //for Level access (START)
+        <label for="g-recaptcha-response" style="display:none">response</label>
+        <label for="g-recaptcha-response-100000" style="display:none"> response-100000</label>
+        <label for="g-recaptcha-response-100001" style="display:none"> response-100001</label>
+        //for Level access (END)
+
+    }
+
+
+}
+<script>
+    function checkCookie() {
+        //debugger;
+        var errormsg = document.getElementById("Cookieerror");
+        var btn = document.getElementById("btnCookieerror");
+        var cookieEnabled = navigator.cookieEnabled;
+        //var cookieEnabled = (document.cookie.indexOf("testcookie") != -1) ? true : false;
+        if (!cookieEnabled) {
+            document.cookie = "testcookie";
+            cookieEnabled = document.cookie.indexOf("testcookie") != -1;
+            errormsg.style.visibility = 'visible';
+            errormsg.style.display = 'block';
+            btn.style.display = 'none';
+        }
+        else {
+            errormsg.style.display = 'none';
+            btn.style.display = 'block';
+
+        }
+        return cookieEnabled || showCookieFail();
+    }
+    checkCookie();
+
+    // Focus on First Error
+    $('#submitbtn').click(function () {
+        var save = "";
+        $(".input").each(function () {
+            if ($(this).val() == "") {
+                $(this).focus();
+                return false;
+
+            }
+            save++;
+        });
+
+        if (save == $(".input").length) { console.log("save"); }
+
+    });
+    // Date of Birth
+    let jqDate = $('#dob');
+    jqDate.bind('keyup', function (ev) {
+        if (ev.which !== 8) {
+            let input = jqDate.val();
+            let out = input.replace(/\D/g, '');
+            let len = out.length;
+
+            if (len > 1 && len < 4) {
+                out = out.substring(0, 2) + '/' + out.substring(2, 3);
+            } else if (len >= 4) {
+                out = out.substring(0, 2) + '/' + out.substring(2, 4) + '/' + out.substring(4, len);
+                out = out.substring(0, 10)
+            }
+            jqDate.val(out)
+        }
+    });
+
+    function isNumber(evt) {
+        evt = (evt) ? evt : window.event;
+        var charCode = (evt.which) ? evt.which : evt.keyCode;
+        if (charCode > 31 && (charCode < 47 || charCode > 57)) {
+            return false;
+        }
+        return true;
+    }
+
+
+
+</script>
+

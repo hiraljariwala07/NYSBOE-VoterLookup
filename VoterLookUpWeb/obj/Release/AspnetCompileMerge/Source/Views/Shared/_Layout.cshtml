@@ -1,0 +1,147 @@
+﻿<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <!-- CC147 - Build: 20251216.01 Updated the Header & Footer, Added Logic around Error.html-->
+    <meta charset="utf-8" />
+    <meta http-equiv="Cache-control" content="no-cache">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="googlebot" content="noarchive">
+    <meta name="robots" content="noarchive">
+    <title>@ViewBag.Title</title>
+    <link href="~/Images/favicon.ico" rel="shortcut icon" type="image/x-icon" />  @*FavIcon*@
+
+    @Styles.Render("~/Content/css")
+    @Scripts.Render("~/bundles/modernizr")
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @Scripts.Render("~/bundles/jqueryval")
+    @RenderSection("scripts", required: false)
+
+    <!-- Start : Global site tag (gtag.js) - Google Analytics- Upgrade to GA4 (08/02/2022) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DXW8MSLBWK"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-DXW8MSLBWK');
+    </script>
+
+
+    <!-- Stop: Global site tag (gtag.js) - Google Analytics -->
+    <!-- Cloudflare Web Analytics -->
+    <script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "3a29d14304594abb8c4901c7831e7182"}'>
+    </script>
+    <!-- End Cloudflare Web Analytics -->
+    <!--(START) ITS Design System 11/18/2025-->
+    <script type="module" src="https://designsystem.ny.gov/assets/js/vendor/nysds.js" async=""></script>
+    <!--(END) ITS Design System-->
+
+    <style>
+
+        .div1 {
+            float: left;
+            width: 350px;
+            height: 100px;
+            margin: 10px;
+        }
+
+        .div2 {
+            float: left;
+        }
+
+        .buttonlink {
+            background: none !important;
+            border: none;
+            padding: 0 !important;
+            /*optional*/
+            font-family: arial,sans-serif; /*input has OS specific font-family*/
+            color: #069;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+
+        .form-control:hover {
+            border-color: #09464C;
+        }
+
+        .navbar-inverse {
+            background-color: #09464c;
+        }
+
+        .grecaptcha-badge {
+            bottom: 130px !important;
+        }
+
+        @@media print {
+            .nygov-universal-container {
+                display: none;
+            }
+        }
+
+        .candidateinfoBox {
+            min-height: 0px;
+        }
+
+        #nygov-universal-footer .nys-footermenu li a {
+            text-decoration: underline;
+        }
+    </style>
+
+</head>
+<body style="padding-top: 0px">
+
+    <div style="font-size: 70%; padding-left: .5em;"><a href="#main" style="color:#006699">SKIP TO MAIN CONTENT</a></div>
+
+
+    <!-- Google Tag Manager -->
+    <script>(function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' }); var f = d.getElementsByTagName(s)[0]; var j = d.createElement(s); var dl = l != 'dataLayer' ? '&l=' + l : ''; j.src = '//www.googletagmanager.com/gtm.js?id=' + i + dl; j.async = true; f.parentNode.insertBefore(j, f); })(window, document, 'script', 'dataLayer', 'GTM-T4FP6H');</script>
+    <noscript><iframe src="//www.googletagmanager.com/ns.html?id=GTM-T4FP6H" height="0" width="0" title="Hidden NYS Banner" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager -->
+    <!-- Start NEW BANNER 11/18/2025-->
+    <!-- NYS UNAV header-->
+    <nys-unavheader hideSearch hideTranslate></nys-unavheader>
+    <!-- END NEW BANNER-->   
+
+    <div class="navbar navbar-inverse" style="margin-bottom: 0px; border-color:white">
+        <div id="nygov-universal-navigation" style="height: 10px;" class="nygov-universal-container" data-iframe="true" data-updated="2014-11-07 08:30">
+
+        </div>
+
+        <div class="container">
+            <div class="navbar-header">
+                <a id="main" class="navbar-brand navbarpadding" style="color:white" aria-label="Link for NY State Board of Elections" href="https://www.elections.ny.gov/" target="_blank" rel="noopener"><b>NY State Board of Elections</b></a>
+
+
+            </div>
+
+        </div>
+    </div>
+    <div class="container body-content">
+        @RenderBody()
+
+        <footer></footer>
+    </div>
+
+    <!-- NYS UNAV NEW FOOTER 11/18/2025 -->
+    <nys-unavfooter></nys-unavfooter>
+
+
+</body>
+</html>
+
+<script type="text/javascript">
+
+    $('.buttonlink').click(function () {
+        var id = $(this).data('id');
+        var id2 = $(this).data('id2');
+        var id3 = $(this).data('id3');
+        $("#hiddenStreetNum").val(id2);
+        $("#hiddenStreetName").val(id);
+        $("#hiddeninternalid").val(id3);
+    });
+   
+</script>
+
